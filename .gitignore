@@ -1,0 +1,23 @@
+# Build outputs
+Debug/
+Release/
+.codex_build/
+
+# STM32CubeIDE generated transient files
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.verilog
+
+# Logs and local temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
